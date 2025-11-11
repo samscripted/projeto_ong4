@@ -1,0 +1,10 @@
+body{font-family:Arial,sans-serif;margin:0;padding:0;line-height:1.6;transition:background-color .3s,color .3s}
+header{background:#0066cc;color:#fff;padding:10px;text-align:center}
+nav ul{list-style:none;padding:0;margin:0;display:flex;justify-content:center;gap:15px}
+nav a{color:#fff;text-decoration:none;font-weight:bold}
+.hidden{display:none}
+main{padding:20px}
+footer{text-align:center;padding:10px;background:#eee}
+body.modo-escuro{background:#121212;color:#f0f0f0}
+body.alto-contraste{background:#000;color:#fff}
+button:focus,a:focus{outline:3px solid #00f}
